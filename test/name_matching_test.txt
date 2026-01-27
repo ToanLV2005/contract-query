@@ -97,6 +97,12 @@ Name: CÔNG TY TNHH SẢN XUẤT MINH LONG
 Query: Hợp đồng công ty ViệtTiến ?
 Name: CÔNG TY CỔ PHẦN MAY VIỆT TIẾN
 
+Query: Hợp đồng công ty việttiến ?
+Name: CÔNG TY CỔ PHẦN MAY VIỆT TIẾN
+
+Query: Hợp đồng công ty Việttiến ?
+Name: CÔNG TY CỔ PHẦN MAY VIỆT TIẾN
+
 Query: Công ty AnPhú Thịnh có gì?
 Name: CÔNG TY TNHH AN PHÚ THỊNH
 

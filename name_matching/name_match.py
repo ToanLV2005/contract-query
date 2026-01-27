@@ -11,6 +11,8 @@ def name_extract(query:str):
     - Return ONLY the extracted names in JSON format
     - Extract only the core company name, remove legal prefixes like:
     "Công ty", "TNHH", "Cổ phần", "CP", "CÔNG TY", "Tập đoàn", "Co.", "Ltd", "Corporation", "Inc"
+    - Make sure to split the name if there's a missing space like : "AnLong" to "AnLong"
+    - Make sure to remove excess space between the name like: "A n Lo ng" to "An Long"
     - If no party name found, return empty arrays
     - Do not add explanations or extra text
 
@@ -20,6 +22,12 @@ def name_extract(query:str):
     Examples:
     - Input: "Hợp đồng của Công ty TNHH Phú Tài"
     Output: {"company": ["Phú Tài"]}
+
+    - Input: "Hợp đồng của Công ty TNHH AnLong"
+    Output: {"company": ["An Long"]}
+
+    - Input: "Hợp đồng của Công ty TNHH A n Lo ng"
+    Output: {"company": ["An Long"]}
 
     - Input: "Tổng giá trị hợp đồng của Tập đoàn FPT và VNPT"
     Output: {"company": ["FPT", "VNPT"]}
@@ -35,6 +43,7 @@ def name_extract(query:str):
     resp = call_llm(system_prompt, user_prompt)
     msg = resp["choices"][0]["message"]
     content = msg.get("content")
+    print("Content:==================== \n", content)
     name_dict = json.loads(content)
     company_names = name_dict["company"]
     return company_names
@@ -74,3 +83,4 @@ def name_match(query:str):
         "Matched names": similar_names,
         "result": result
     }
+

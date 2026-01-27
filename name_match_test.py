@@ -1,6 +1,4 @@
 from name_matching.name_match import name_match  
-from datetime import datetime
-
 
 def parse_test_file(filepath: str) -> list:
     """
@@ -97,7 +95,6 @@ def run_tests(test_file: str, output_file: str):
 
     # Write results to file
     with open(output_file, 'w', encoding='utf-8') as f:
-        f.write(f"Test Run: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n")
         f.write(f"Total Tests: {total}\n")
         f.write("=" * 70 + "\n\n")
 
