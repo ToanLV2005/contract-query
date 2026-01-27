@@ -94,6 +94,15 @@ Name: CÔNG TY CỔ PHẦN MAY VIỆT
 Query: Công ty MinhLong có gì?
 Name: CÔNG TY TNHH SẢN XUẤT MINH LONG
 
+Query: Hợp đồng công ty ViệtTiến ?
+Name: CÔNG TY CỔ PHẦN MAY VIỆT TIẾN
+
+Query: Công ty AnPhú Thịnh có gì?
+Name: CÔNG TY TNHH AN PHÚ THỊNH
+
+Query: Công ty Vạ n An có gì?
+Name: CÔNG TY TNHH VẠN AN
+
 # ==================== WITH LEGAL ENTITY PREFIX ====================
 Query: Hợp đồng của TNHH An Phát
 Name: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT

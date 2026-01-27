@@ -5,7 +5,6 @@ from datetime import datetime
 def parse_test_file(filepath: str) -> list:
     """
     Parse test file and return list of (query, expected_name) tuples.
-    Skips comment lines (starting with #) and empty lines.
     """
     test_cases = []
 

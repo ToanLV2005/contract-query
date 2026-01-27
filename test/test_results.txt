@@ -1,5 +1,5 @@
-Test Run: 2026-01-27 15:30:34
-Total Tests: 61
+Test Run: 2026-01-27 16:03:19
+Total Tests: 64
 ======================================================================
 
 ======================================================================
@@ -143,7 +143,7 @@ Output:
   Extracted: ['May Viet nam']
   Retrieved: 10 candidates
   Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT', 70.0), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 78.57142857142857), ('CÔNG TY TNHH MAY MẶC VIỆT', 75.0), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 72.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 69.23076923076923), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 72.0)]
-  Final result: NONE
+  Final result: CÔNG TY CỔ PHẦN MAY VIỆT
 Expected: CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM
 Status: FAIL
 ======================================================================
@@ -241,7 +241,7 @@ Query: Công Ty minh long SẢN XUẤT
 Output:
   Extracted: ['minh long SẢN XUẤT']
   Retrieved: 10 candidates
-  Fuzzy matched: [('CÔNG TY TNHH SẢN XUẤT MINH LONG', 100.0), ('CÔNG TY TNHH MINH LONG PHÁT', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 84.21052631578948), ('CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC', 100.0), ('CÔNG TY TNHH MINH LUÂN', 77.77777777777777), ('CÔNG TY CỔ PHẦN MINH LONG GROUP', 100.0)]
+  Fuzzy matched: [('CÔNG TY TNHH SẢN XUẤT MINH LONG', 100.0), ('CÔNG TY TNHH MINH LONG PHÁT', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 84.21052631578948), ('CÔNG TY TNHH MINH LUÂN', 77.77777777777777), ('CÔNG TY CỔ PHẦN MINH LONG GROUP', 100.0)]
   Final result: CÔNG TY TNHH SẢN XUẤT MINH LONG
 Expected: CÔNG TY TNHH SẢN XUẤT MINH LONG
 Status: PASS
@@ -272,6 +272,33 @@ Output:
   Final result: CÔNG TY TNHH SẢN XUẤT MINH PHONG
 Expected: CÔNG TY TNHH SẢN XUẤT MINH LONG
 Status: FAIL
+======================================================================
+Query: Hợp đồng công ty ViệtTiến ?
+Output:
+  Extracted: ['ViệtTiến']
+  Retrieved: 10 candidates
+  Fuzzy matched: []
+  Final result: None
+Expected: CÔNG TY CỔ PHẦN MAY VIỆT TIẾN
+Status: FAIL
+======================================================================
+Query: Công ty AnPhú Thịnh có gì?
+Output:
+  Extracted: ['AnPhú Thịnh']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH AN PHÚ THỊNH', 95.65217391304348), ('CÔNG TY TNHH VAN PHÚC', 52.63157894736842), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 55.55555555555556), ('CÔNG TY TNHH AN PHÁT PHÁT TRIỂN', 58.333333333333336)]
+  Final result: NONE
+Expected: CÔNG TY TNHH AN PHÚ THỊNH
+Status: FAIL
+======================================================================
+Query: Công ty Vạ n An có gì?
+Output:
+  Extracted: ['Vạ n An']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH VẠN AN', 76.92307692307692), ('CÔNG TY TNHH VẠN NIÊN', 66.66666666666666)]
+  Final result: CÔNG TY TNHH VẠN AN
+Expected: CÔNG TY TNHH VẠN AN
+Status: PASS
 ======================================================================
 Query: Hợp đồng của TNHH An Phát
 Output:
@@ -329,9 +356,9 @@ Status: PASS
 ======================================================================
 Query: HĐ công ty SX Minh Long
 Output:
-  Extracted: ['SX Minh Long']
+  Extracted: ['Minh Long']
   Retrieved: 10 candidates
-  Fuzzy matched: [('CÔNG TY TNHH MINH LONG PHÁT', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH LONG', 100.0), ('CÔNG TY CỔ PHẦN MINH LONG GROUP', 100.0), ('CÔNG TY TNHH MINH LUÂN', 77.77777777777777), ('CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 84.21052631578948)]
+  Fuzzy matched: [('CÔNG TY TNHH MINH LONG PHÁT', 100.0), ('CÔNG TY CỔ PHẦN MINH LONG GROUP', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH LONG', 100.0), ('CÔNG TY TNHH MINH LUÂN', 77.77777777777777), ('CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 84.21052631578948)]
   Final result: CÔNG TY TNHH SẢN XUẤT MINH LONG
 Expected: CÔNG TY TNHH SẢN XUẤT MINH LONG
 Status: PASS
@@ -376,7 +403,7 @@ Query: Việt May công ty
 Output:
   Extracted: ['Việt May']
   Retrieved: 10 candidates
-  Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT', 100.0), ('CÔNG TY TNHH MAY MẶC VIỆT', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 100.0), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 100.0)]
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT', 100.0), ('CÔNG TY TNHH MAY MẶC VIỆT', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 100.0), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 100.0)]
   Final result: CÔNG TY CỔ PHẦN MAY VIỆT
 Expected: CÔNG TY CỔ PHẦN MAY VIỆT
 Status: PASS
@@ -484,7 +511,7 @@ Query: Tìm hợp đồng May Việt gốc, không phải May Việt Tiến
 Output:
   Extracted: ['May Việt gốc', 'May Việt Tiến']
   Retrieved: 10 candidates
-  Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT', 100.0), ('CÔNG TY TNHH MAY MẶC VIỆT', 83.33333333333333), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 80.0), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 80.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 80.0), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 80.0)]
+  Fuzzy matched: [('CÔNG TY TNHH MAY MẶC VIỆT', 83.33333333333333), ('CÔNG TY CỔ PHẦN MAY VIỆT', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 80.0), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 80.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 80.0), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 80.0)]
   Final result: CÔNG TY CỔ PHẦN MAY VIỆT
 Expected: CÔNG TY CỔ PHẦN MAY VIỆT
 Status: PASS
@@ -556,5 +583,5 @@ Status: PASS
 ======================================================================
 SUMMARY
 ======================================================================
-Correct: 55/61
-Accuracy: 90.16%
+Correct: 56/64
+Accuracy: 87.50%
