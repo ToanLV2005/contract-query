@@ -1,6 +1,6 @@
 import requests
 from sentence_transformers import SentenceTransformer
-from name_search import get_name_in_db
+from name_matching.name_search import get_name_in_db
 import json
 
 LLM_BASE_URL = "https://mkp-api.fptcloud.com/v1"

@@ -1,6 +1,6 @@
 from sentence_transformers import SentenceTransformer
 from typing import List, Dict, Any
-from embed import dense_embed, sparse_embed
+from name_matching.embed import dense_embed, sparse_embed
 from qdrant_client import QdrantClient
 from qdrant_client.models import Prefetch, FusionQuery, Fusion, SparseVector
 import requests

@@ -2,7 +2,7 @@ import psycopg2
 from sentence_transformers import SentenceTransformer
 from qdrant_client import QdrantClient
 from qdrant_client.models import Distance, VectorParams, PointStruct, SparseVectorParams
-from embed import embed_names, hybrid_embed_names
+from name_matching.embed import embed_names, hybrid_embed_names
 
 COLLECTION_NAME = "name_storage"
 QDRANT_URL = "http://localhost:6333"

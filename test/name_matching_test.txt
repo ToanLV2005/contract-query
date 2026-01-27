@@ -1,0 +1,198 @@
+# ==================== EXACT MATCHES ====================
+Query: Tổng giá trị hợp đồng công ty An Phát tham gia
+Name: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+
+Query: Công ty May Việt đã ký bao nhiêu hợp đồng?
+Name: CÔNG TY CỔ PHẦN MAY VIỆT
+
+Query: Liệt kê các hợp đồng của Minh Long trong năm 2023
+Name: CÔNG TY TNHH SẢN XUẤT MINH LONG
+
+Query: Hợp đồng nào có bên mua là V.A.N?
+Name: CÔNG TY TNHH V.A.N
+
+Query: Tìm hợp đồng với công ty D&D
+Name: CÔNG TY TNHH D&D
+
+# ==================== DISTINGUISH SIMILAR NAMES ====================
+Query: Giá trị hợp đồng lớn nhất của An Phát Food là bao nhiêu?
+Name: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD
+
+Query: Công ty May Việt Tiến mua những sản phẩm gì?
+Name: CÔNG TY CỔ PHẦN MAY VIỆT TIẾN
+
+Query: Hợp đồng giữa Minh Long Ceramic và bên nào?
+Name: CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC
+
+Query: Tổng số tiền công ty An Phước đã thanh toán
+Name: CÔNG TY TNHH AN PHƯỚC
+
+Query: Danh sách hợp đồng của TNHH Vạn An
+Name: CÔNG TY TNHH VẠN AN
+
+Query: Công ty D&D Tech có bao nhiêu hợp đồng đang hiệu lực?
+Name: CÔNG TY TNHH D&D TECH
+
+Query: Hợp đồng mua vải của May Việt Thắng
+Name: CÔNG TY CỔ PHẦN MAY VIỆT THẮNG
+
+Query: Cho tôi biết hợp đồng với bên Minh Luân
+Name: CÔNG TY TNHH MINH LUÂN
+
+Query: Ai là đại diện ký hợp đồng của V.A.N Logistics?
+Name: CÔNG TY TNHH V.A.N LOGISTICS
+
+# ==================== NO DIACRITICS (Vietnamese without accents) ====================
+Query: Cong ty An Phat co bao nhieu hop dong?
+Name: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+
+Query: Hop dong voi May Viet nam 2024
+Name: CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM
+
+Query: Tim hop dong Minh Long
+Name: CÔNG TY TNHH SẢN XUẤT MINH LONG
+
+Query: Gia tri hop dong cua An Phuoc
+Name: CÔNG TY TNHH AN PHƯỚC
+
+# ==================== TYPOS / MISSPELLINGS ====================
+Query: Hợp đồng với công ty Anphát
+Name: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+
+Query: Tìm hợp đồng của May Viet
+Name: CÔNG TY CỔ PHẦN MAY VIỆT
+
+Query: Công ty Minh Lng có hợp đồng nào?
+Name: CÔNG TY TNHH SẢN XUẤT MINH LONG
+
+Query: Hợp đồng bên An Phat Food
+Name: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD
+
+Query: Thông tin về công ty V.AN
+Name: CÔNG TY TNHH V.A.N
+
+Query: Hợp đồng D and D
+Name: CÔNG TY TNHH D&D
+
+# ==================== LOWERCASE / MIXED CASE ====================
+Query: tổng giá trị hợp đồng an phát
+Name: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+
+Query: HỢP ĐỒNG CÔNG TY MAY VIỆT
+Name: CÔNG TY CỔ PHẦN MAY VIỆT
+
+Query: Công Ty minh long SẢN XUẤT
+Name: CÔNG TY TNHH SẢN XUẤT MINH LONG
+
+# ==================== EXTRA/MISSING SPACES ====================
+Query: Hợp đồng với AnPhát
+Name: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+
+Query: Tìm hợp đồng May   Việt
+Name: CÔNG TY CỔ PHẦN MAY VIỆT
+
+Query: Công ty MinhLong có gì?
+Name: CÔNG TY TNHH SẢN XUẤT MINH LONG
+
+# ==================== WITH LEGAL ENTITY PREFIX ====================
+Query: Hợp đồng của TNHH An Phát
+Name: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+
+Query: Công ty cổ phần May Việt mua gì?
+Name: CÔNG TY CỔ PHẦN MAY VIỆT
+
+Query: CTY TNHH Minh Long
+Name: CÔNG TY TNHH SẢN XUẤT MINH LONG
+
+Query: Hợp đồng công ty TNHH thương mại An Phát
+Name: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+
+# ==================== ABBREVIATIONS ====================
+Query: Hợp đồng với cty An Phát
+Name: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+
+Query: Tìm HD của May Việt
+Name: CÔNG TY CỔ PHẦN MAY VIỆT
+
+Query: HĐ công ty SX Minh Long
+Name: CÔNG TY TNHH SẢN XUẤT MINH LONG
+
+# ==================== PARTIAL NAME IN LONG QUERY ====================
+Query: Tôi muốn biết tổng giá trị tất cả các hợp đồng mà công ty An Phát đã ký kết trong năm 2023, bao gồm cả vai trò bên mua và bên bán
+Name: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+
+Query: Cho tôi danh sách các sản phẩm mà bên May Việt đã đặt hàng, kèm theo số lượng và đơn giá của từng sản phẩm
+Name: CÔNG TY CỔ PHẦN MAY VIỆT
+
+Query: Ai là người đại diện ký hợp đồng cho phía Minh Long trong hợp đồng mua máy may công nghiệp?
+Name: CÔNG TY TNHH SẢN XUẤT MINH LONG
+
+# ==================== WORD ORDER CHANGES ====================
+Query: Hợp đồng Phát An
+Name: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+
+Query: Việt May công ty
+Name: CÔNG TY CỔ PHẦN MAY VIỆT
+
+Query: Long Minh sản xuất
+Name: CÔNG TY TNHH SẢN XUẤT MINH LONG
+
+# ==================== SPECIAL CHARACTERS ====================
+Query: Hợp đồng với D & D
+Name: CÔNG TY TNHH D&D
+
+Query: Công ty V . A . N có hợp đồng nào?
+Name: CÔNG TY TNHH V.A.N
+
+Query: Tìm hợp đồng V.A.N.
+Name: CÔNG TY TNHH V.A.N
+
+Query: Hợp đồng DD (D&D)
+Name: CÔNG TY TNHH D&D
+
+# ==================== NO MATCH / NON-EXISTENT ====================
+Query: Hợp đồng nào có Samsung tham gia?
+Name: NONE
+
+Query: Tìm hợp đồng với công ty Hòa Phát
+Name: NONE
+
+Query: Giá trị hợp đồng Vinamilk năm 2023
+Name: NONE
+
+Query: Công ty FPT có bao nhiêu hợp đồng?
+Name: NONE
+
+Query: Hợp đồng với bên ABC XYZ
+Name: NONE
+
+# ==================== AMBIGUOUS / CONFUSING SIMILAR NAMES ====================
+Query: Hợp đồng với An Phát (không phải An Phát Food)
+Name: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+
+Query: Tìm hợp đồng May Việt gốc, không phải May Việt Tiến
+Name: CÔNG TY CỔ PHẦN MAY VIỆT
+
+Query: Công ty Minh Long (công ty sản xuất, không phải Minh Long Ceramic)
+Name: CÔNG TY TNHH SẢN XUẤT MINH LONG
+
+# ==================== QUERIES WITH NOISE / FILLER WORDS ====================
+Query: Ờ cho tôi hỏi là cái hợp đồng với bên An Phát ấy
+Name: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+
+Query: Này, tìm giúp tôi mấy cái hợp đồng của May Việt đi
+Name: CÔNG TY CỔ PHẦN MAY VIỆT
+
+Query: Hmm công ty Minh Long có hợp đồng gì không nhỉ?
+Name: CÔNG TY TNHH SẢN XUẤT MINH LONG
+
+# ==================== QUERIES WITHOUT COMPANY NAME ====================
+Query: Tổng giá trị tất cả hợp đồng năm 2023
+Name: NONE
+
+Query: Liệt kê các hợp đồng có giá trị trên 100 triệu
+Name: NONE
+
+Query: Ai là đại diện ký hợp đồng nhiều nhất?
+Name: NONE
+

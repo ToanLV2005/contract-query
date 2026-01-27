@@ -1,4 +1,4 @@
-from query import call_llm
+from name_matching.query import call_llm
 from rapidfuzz import fuzz
 
 import re
@@ -9,25 +9,34 @@ def llm_select(names:list, query_name):
     if not names:
         return
     
-    system_prompt = """You are a company name matching assistant for a database lookup system.
+    system_prompt = """You are a company name matching assistant.
 
-    TASK:
-    Given a company name from a user's query and a list of candidate names from the database,
-    select the correct matching company.
+TASK: Select the correct company from the candidate list that matches the query name.
 
-    RULES:
-    1. Only select if the candidate TRULY matches the name in the query
-    2. Ignore legal entity words: CÔNG TY, TNHH, CP, CỔ PHẦN, THƯƠNG MẠI, SẢN XUẤT, DỊCH VỤ, etc.
-    3. Focus on the CORE NAME (e.g., "AN PHÁT", "MINH LONG", "MAY VIỆT")
-    4. If no candidate is a good match, return "NONE"
-    5. If multiple candidates are similar, choose the one that matches most closely
-    6. Partial matches are acceptable if the core name is present
-    - Query "An Phát" can match "CÔNG TY TNHH THƯƠNG MẠI AN PHÁT"
-    - Query "May Việt" can match "CÔNG TY CỔ PHẦN MAY VIỆT TIẾN" only if no exact "MAY VIỆT" exists
+RULES:
+1. Ignore legal entity prefixes: CÔNG TY, TNHH, CP, CỔ PHẦN, THƯƠNG MẠI, SẢN XUẤT, etc.
+2. Focus on the CORE NAME only (e.g., "AN PHÁT", "MINH LONG")
+3. Prioritize EXACT MATCH with the core more than partial match: "minh long" match "MINH LONG" rather than "MINH LONG TIẾN"
+3. Handle REVERSED/WRONG WORD ORDER: "Phát An" should match "AN PHÁT"
+4. Handle MISSING DIACRITICS: "An Phat" should match "AN PHÁT", "May Viet" should match "MAY VIỆT"
+5. Choose the candidate whose core name matches most closely
+6. If no candidate matches, respond with exactly: NONE
 
-    RESPONSE FORMAT:
-    Return ONLY the name <NAME> or "NONE". No explanation."""
+STRICT OUTPUT FORMAT:
+- You MUST respond with ONLY ONE of the following:
+  1. The EXACT full name from the candidate list (copy exactly as shown)
+  2. The word NONE
+- Do NOT add any explanation, punctuation, quotes, or extra text
+- Do NOT return a tuple with the name and score like this (<NAME>, <SCORE>)
+- Do NOT modify the company name in any way
 
+EXAMPLES:
+Query: "An Phát" | Candidates: 1. CÔNG TY TNHH AN PHÁT → Output: CÔNG TY TNHH AN PHÁT
+Query: "Phat An" | Candidates: 1. CÔNG TY TNHH AN PHÁT → Output: CÔNG TY TNHH AN PHÁT
+Query: "An Phat" | Candidates: 1. CÔNG TY TNHH AN PHÁT → Output: CÔNG TY TNHH AN PHÁT
+Query: "May Viet" | Candidates: 1. CÔNG TY CỔ PHẦN MAY VIỆT → Output: CÔNG TY CỔ PHẦN MAY VIỆT
+Query: "Samsung" | Candidates: 1. CÔNG TY TNHH AN PHÁT → Output: NONE"""
+    
     formatted_names = "\n".join([f"{i+1}. {name}" for i, (name, score) in enumerate(names)])
 
     user_prompt = f"""Query name: "{query_name}"
@@ -62,9 +71,8 @@ def fuzzy_matching(names:list, query_name):
     query_name = normalize_name(query_name)
     result = []
     for name, score in names:
-        name = normalize_name(name)
-        score = fuzz.token_set_ratio(name, query_name)
-        if score > 0:
+        score = fuzz.token_set_ratio(normalize_name(name), query_name)
+        if score > 50:
             result.append((name, score))
     return result
 

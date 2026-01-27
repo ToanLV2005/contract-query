@@ -1,7 +1,7 @@
-from query import call_llm
-from name_search import get_name_in_db
+from name_matching.query import call_llm
+from name_matching.name_search import get_name_in_db
+from name_matching.name_selection import fuzzy_matching, llm_select
 import json
-from name_selection import llm_select, fuzzy_matching
 
 def name_extract(query:str):
     system_prompt = """
@@ -15,20 +15,20 @@ def name_extract(query:str):
     - Do not add explanations or extra text
 
     Output format (JSON only, no extra text):
-    {"company": [], "person": []}
+    {"company": []}
 
     Examples:
-    - Input: "Hợp đồng giữa Công ty TNHH Phú Tài và Nguyễn Văn A"
-    Output: {"company": ["Phú Tài"], "person": ["Nguyễn Văn A"]}
+    - Input: "Hợp đồng của Công ty TNHH Phú Tài"
+    Output: {"company": ["Phú Tài"]}
 
     - Input: "Tổng giá trị hợp đồng của Tập đoàn FPT và VNPT"
-    Output: {"company": ["FPT", "VNPT"], "person": []}
+    Output: {"company": ["FPT", "VNPT"]}
 
     - Input: "Số lượng hợp đồng trong năm 2024"
-    Output: {"company": [], "person": []}
+    Output: {"company": []}
 
-    - Input: "Công ty Cổ phần ABC XYZ ký với Trần Thị B"
-    Output: {"company": ["ABC XYZ"], "person": ["Trần Thị B"]}
+    - Input: "Công ty Cổ phần ABC XYZ"
+    Output: {"company": ["ABC XYZ"]}
     """
     user_prompt = f"Extract name from this query: {query}"
     
@@ -37,13 +37,40 @@ def name_extract(query:str):
     content = msg.get("content")
     name_dict = json.loads(content)
     company_names = name_dict["company"]
-    person_names = name_dict["person"]
     return company_names
         
 
 def name_match(query:str):
     names = name_extract(query)
+    if len(names) == 0:
+        return {
+            "Extracted name": None,    
+            "Retrieved names": [],
+            "Matched names": [],
+            "result": None
+    }
     hits = get_name_in_db(names[0])
-    print(fuzzy_matching(hits, names[0]))
+    similar_names = fuzzy_matching(hits, names[0])
+    if len(similar_names) == 0:
+        return {
+            "Extracted name": names,    
+            "Retrieved names": hits,
+            "Matched names": [],
+            "result": None
+    }
+    elif len(similar_names) == 1:
+        return {
+            "Extracted name": names,    
+            "Retrieved names": hits,
+            "Matched names": similar_names,
+            "result": similar_names[0][0]
+    }
+    
+    result = llm_select(similar_names, names[0])
 
-name_match("Tổng giá trị hợp đồng công ty HƯNG VIỆT tham gia")
+    return {
+        "Extracted name": names,    
+        "Retrieved names": hits,
+        "Matched names": similar_names,
+        "result": result
+    }

@@ -1,0 +1,560 @@
+Test Run: 2026-01-27 15:30:34
+Total Tests: 61
+======================================================================
+
+======================================================================
+Query: Tổng giá trị hợp đồng công ty An Phát tham gia
+Output:
+  Extracted: ['An Phát']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH AN PHÁT PHÁT TRIỂN', 100.0), ('CÔNG TY CỔ PHẦN AN PHÁT HOLDINGS', 100.0), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 100.0), ('CÔNG TY TNHH MINH LONG PHÁT', 72.72727272727272), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD', 100.0), ('CÔNG TY TNHH AN PHƯỚC', 66.66666666666666), ('CÔNG TY TNHH AN PHÚ THỊNH', 63.1578947368421)]
+  Final result: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Expected: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Status: PASS
+======================================================================
+Query: Công ty May Việt đã ký bao nhiêu hợp đồng?
+Output:
+  Extracted: ['May Việt']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT', 100.0), ('CÔNG TY TNHH MAY MẶC VIỆT', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 100.0), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 100.0)]
+  Final result: CÔNG TY CỔ PHẦN MAY VIỆT
+Expected: CÔNG TY CỔ PHẦN MAY VIỆT
+Status: PASS
+======================================================================
+Query: Liệt kê các hợp đồng của Minh Long trong năm 2023
+Output:
+  Extracted: ['Minh Long']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH MINH LONG PHÁT', 100.0), ('CÔNG TY CỔ PHẦN MINH LONG GROUP', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH LONG', 100.0), ('CÔNG TY TNHH MINH LUÂN', 77.77777777777777), ('CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 84.21052631578948)]
+  Final result: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Expected: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Status: PASS
+======================================================================
+Query: Hợp đồng nào có bên mua là V.A.N?
+Output:
+  Extracted: ['V.A.N']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH V.A.N', 100.0), ('CÔNG TY TNHH V.A.N LOGISTICS', 100.0)]
+  Final result: CÔNG TY TNHH V.A.N
+Expected: CÔNG TY TNHH V.A.N
+Status: PASS
+======================================================================
+Query: Tìm hợp đồng với công ty D&D
+Output:
+  Extracted: ['D&D']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH D&D', 100.0), ('CÔNG TY TNHH D&D TECH', 100.0), ('CÔNG TY TNHH D&D FOOD', 100.0)]
+  Final result: CÔNG TY TNHH D&D
+Expected: CÔNG TY TNHH D&D
+Status: PASS
+======================================================================
+Query: Giá trị hợp đồng lớn nhất của An Phát Food là bao nhiêu?
+Output:
+  Extracted: ['An Phát Food']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD', 100.0), ('CÔNG TY TNHH D&D FOOD', 66.66666666666666), ('CÔNG TY TNHH AN PHÁT PHÁT TRIỂN', 73.6842105263158), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 100.0), ('CÔNG TY CỔ PHẦN AN PHÁT HOLDINGS', 73.6842105263158), ('CÔNG TY TNHH MINH LONG PHÁT', 53.84615384615385)]
+  Final result: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD
+Expected: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD
+Status: PASS
+======================================================================
+Query: Công ty May Việt Tiến mua những sản phẩm gì?
+Output:
+  Extracted: ['May Việt Tiến']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT', 100.0), ('CÔNG TY TNHH MAY MẶC VIỆT', 80.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 81.48148148148148), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 76.92307692307692), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 76.19047619047619)]
+  Final result: CÔNG TY CỔ PHẦN MAY VIỆT TIẾN
+Expected: CÔNG TY CỔ PHẦN MAY VIỆT TIẾN
+Status: PASS
+======================================================================
+Query: Hợp đồng giữa Minh Long Ceramic và bên nào?
+Output:
+  Extracted: ['Minh Long Ceramic']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC', 100.0), ('CÔNG TY TNHH MINH LONG PHÁT', 78.26086956521739), ('CÔNG TY TNHH SẢN XUẤT MINH LONG', 100.0), ('CÔNG TY TNHH MINH LUÂN', 61.53846153846154), ('CÔNG TY CỔ PHẦN MINH LONG GROUP', 75.0), ('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 59.25925925925926)]
+  Final result: CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC
+Expected: CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC
+Status: PASS
+======================================================================
+Query: Tổng số tiền công ty An Phước đã thanh toán
+Output:
+  Extracted: ['An Phước']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH AN PHƯỚC', 100.0), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 66.66666666666666)]
+  Final result: CÔNG TY TNHH AN PHƯỚC
+Expected: CÔNG TY TNHH AN PHƯỚC
+Status: PASS
+======================================================================
+Query: Danh sách hợp đồng của TNHH Vạn An
+Output:
+  Extracted: ['Vạn An']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH VẠN AN', 100.0), ('CÔNG TY TNHH VẠN NIÊN', 71.42857142857143)]
+  Final result: CÔNG TY TNHH VẠN AN
+Expected: CÔNG TY TNHH VẠN AN
+Status: PASS
+======================================================================
+Query: Công ty D&D Tech có bao nhiêu hợp đồng đang hiệu lực?
+Output:
+  Extracted: ['D&D Tech']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH D&D TECH', 100.0), ('CÔNG TY TNHH D&D', 100.0), ('CÔNG TY TNHH D&D FOOD', 54.54545454545455)]
+  Final result: CÔNG TY TNHH D&D TECH
+Expected: CÔNG TY TNHH D&D TECH
+Status: PASS
+======================================================================
+Query: Hợp đồng mua vải của May Việt Thắng
+Output:
+  Extracted: ['May Việt Thắng']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT', 100.0), ('CÔNG TY TNHH MAY MẶC VIỆT', 80.0), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 81.48148148148148), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 88.88888888888889), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 73.33333333333333)]
+  Final result: CÔNG TY CỔ PHẦN MAY VIỆT THẮNG
+Expected: CÔNG TY CỔ PHẦN MAY VIỆT THẮNG
+Status: PASS
+======================================================================
+Query: Cho tôi biết hợp đồng với bên Minh Luân
+Output:
+  Extracted: ['Minh Luân']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH MINH LUÂN', 100.0), ('CÔNG TY TNHH MINH LONG PHÁT', 61.53846153846154), ('CÔNG TY CỔ PHẦN MINH LONG GROUP', 61.53846153846154), ('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 63.1578947368421), ('CÔNG TY TNHH SẢN XUẤT MINH LONG', 77.77777777777777), ('CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC', 61.53846153846154)]
+  Final result: CÔNG TY TNHH MINH LUÂN
+Expected: CÔNG TY TNHH MINH LUÂN
+Status: PASS
+======================================================================
+Query: Ai là đại diện ký hợp đồng của V.A.N Logistics?
+Output:
+  Extracted: ['V.A.N Logistics']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH V.A.N LOGISTICS', 100.0), ('CÔNG TY TNHH V.A.N', 100.0)]
+  Final result: CÔNG TY TNHH V.A.N LOGISTICS
+Expected: CÔNG TY TNHH V.A.N LOGISTICS
+Status: PASS
+======================================================================
+Query: Cong ty An Phat co bao nhieu hop dong?
+Output:
+  Extracted: ['An Phat']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN AN PHÁT HOLDINGS', 52.17391304347826), ('CÔNG TY TNHH AN PHƯỚC', 66.66666666666666), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 85.71428571428571), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD', 63.1578947368421), ('CÔNG TY TNHH AN PHÚ THỊNH', 63.1578947368421), ('CÔNG TY TNHH AN PHÁT PHÁT TRIỂN', 60.0)]
+  Final result: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Expected: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Status: PASS
+======================================================================
+Query: Hop dong voi May Viet nam 2024
+Output:
+  Extracted: ['May Viet nam']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT', 70.0), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 78.57142857142857), ('CÔNG TY TNHH MAY MẶC VIỆT', 75.0), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 72.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 69.23076923076923), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 72.0)]
+  Final result: NONE
+Expected: CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM
+Status: FAIL
+======================================================================
+Query: Tim hop dong Minh Long
+Output:
+  Extracted: ['Minh Long']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH MINH LONG PHÁT', 100.0), ('CÔNG TY CỔ PHẦN MINH LONG GROUP', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH LONG', 100.0), ('CÔNG TY TNHH MINH LUÂN', 77.77777777777777), ('CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 84.21052631578948)]
+  Final result: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Expected: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Status: PASS
+======================================================================
+Query: Gia tri hop dong cua An Phuoc
+Output:
+  Extracted: ['An Phuoc']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH AN PHƯỚC', 75.0), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 66.66666666666666)]
+  Final result: CÔNG TY TNHH AN PHƯỚC
+Expected: CÔNG TY TNHH AN PHƯỚC
+Status: PASS
+======================================================================
+Query: Hợp đồng với công ty Anphát
+Output:
+  Extracted: ['Anphát']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN AN PHÁT HOLDINGS', 54.54545454545455), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 92.3076923076923), ('CÔNG TY TNHH AN PHƯỚC', 57.142857142857146), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD', 66.66666666666666), ('CÔNG TY TNHH AN PHÚ THỊNH', 55.55555555555556), ('CÔNG TY TNHH AN PHÁT PHÁT TRIỂN', 63.1578947368421)]
+  Final result: CÔNG TY CỔ PHẦN AN PHÁT HOLDINGS
+Expected: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Status: FAIL
+======================================================================
+Query: Tìm hợp đồng của May Viet
+Output:
+  Extracted: ['May Viet']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT', 87.5), ('CÔNG TY TNHH MAY MẶC VIỆT', 70.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 63.63636363636363), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 66.66666666666666), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 66.66666666666666), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 58.333333333333336)]
+  Final result: CÔNG TY CỔ PHẦN MAY VIỆT
+Expected: CÔNG TY CỔ PHẦN MAY VIỆT
+Status: PASS
+======================================================================
+Query: Công ty Minh Lng có hợp đồng nào?
+Output:
+  Extracted: ['Minh Lng']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH MINH LUÂN', 82.35294117647058), ('CÔNG TY TNHH MINH LONG PHÁT', 72.72727272727272), ('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 77.77777777777777), ('CÔNG TY CỔ PHẦN MINH LONG GROUP', 69.56521739130434), ('CÔNG TY TNHH SẢN XUẤT MINH LONG', 94.11764705882354), ('CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC', 66.66666666666666)]
+  Final result: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Expected: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Status: PASS
+======================================================================
+Query: Hợp đồng bên An Phat Food
+Output:
+  Extracted: ['An Phat Food']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH D&D FOOD', 66.66666666666666), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD', 91.66666666666667)]
+  Final result: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD
+Expected: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD
+Status: PASS
+======================================================================
+Query: Thông tin về công ty V.AN
+Output:
+  Extracted: ['V.AN']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH V.A.N', 88.88888888888889)]
+  Final result: CÔNG TY TNHH V.A.N
+Expected: CÔNG TY TNHH V.A.N
+Status: PASS
+======================================================================
+Query: Hợp đồng D and D
+Output:
+  Extracted: ['D', 'D']
+  Retrieved: 10 candidates
+  Fuzzy matched: []
+  Final result: None
+Expected: CÔNG TY TNHH D&D
+Status: FAIL
+======================================================================
+Query: tổng giá trị hợp đồng an phát
+Output:
+  Extracted: ['An Phát']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH AN PHÁT PHÁT TRIỂN', 100.0), ('CÔNG TY CỔ PHẦN AN PHÁT HOLDINGS', 100.0), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 100.0), ('CÔNG TY TNHH MINH LONG PHÁT', 72.72727272727272), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD', 100.0), ('CÔNG TY TNHH AN PHƯỚC', 66.66666666666666), ('CÔNG TY TNHH AN PHÚ THỊNH', 63.1578947368421)]
+  Final result: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Expected: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Status: PASS
+======================================================================
+Query: HỢP ĐỒNG CÔNG TY MAY VIỆT
+Output:
+  Extracted: ['MAY VIỆT']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT', 100.0), ('CÔNG TY TNHH MAY MẶC VIỆT', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 100.0), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 100.0)]
+  Final result: CÔNG TY CỔ PHẦN MAY VIỆT
+Expected: CÔNG TY CỔ PHẦN MAY VIỆT
+Status: PASS
+======================================================================
+Query: Công Ty minh long SẢN XUẤT
+Output:
+  Extracted: ['minh long SẢN XUẤT']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH SẢN XUẤT MINH LONG', 100.0), ('CÔNG TY TNHH MINH LONG PHÁT', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 84.21052631578948), ('CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC', 100.0), ('CÔNG TY TNHH MINH LUÂN', 77.77777777777777), ('CÔNG TY CỔ PHẦN MINH LONG GROUP', 100.0)]
+  Final result: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Expected: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Status: PASS
+======================================================================
+Query: Hợp đồng với AnPhát
+Output:
+  Extracted: ['AnPhát']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN AN PHÁT HOLDINGS', 54.54545454545455), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 92.3076923076923), ('CÔNG TY TNHH AN PHƯỚC', 57.142857142857146), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD', 66.66666666666666), ('CÔNG TY TNHH AN PHÚ THỊNH', 55.55555555555556), ('CÔNG TY TNHH AN PHÁT PHÁT TRIỂN', 63.1578947368421)]
+  Final result: CÔNG TY CỔ PHẦN AN PHÁT HOLDINGS
+Expected: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Status: FAIL
+======================================================================
+Query: Tìm hợp đồng May   Việt
+Output:
+  Extracted: ['May Việt']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT', 100.0), ('CÔNG TY TNHH MAY MẶC VIỆT', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 100.0), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 100.0)]
+  Final result: CÔNG TY CỔ PHẦN MAY VIỆT
+Expected: CÔNG TY CỔ PHẦN MAY VIỆT
+Status: PASS
+======================================================================
+Query: Công ty MinhLong có gì?
+Output:
+  Extracted: ['MinhLong']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 77.77777777777777)]
+  Final result: CÔNG TY TNHH SẢN XUẤT MINH PHONG
+Expected: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Status: FAIL
+======================================================================
+Query: Hợp đồng của TNHH An Phát
+Output:
+  Extracted: ['An Phát']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH AN PHÁT PHÁT TRIỂN', 100.0), ('CÔNG TY CỔ PHẦN AN PHÁT HOLDINGS', 100.0), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 100.0), ('CÔNG TY TNHH MINH LONG PHÁT', 72.72727272727272), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD', 100.0), ('CÔNG TY TNHH AN PHƯỚC', 66.66666666666666), ('CÔNG TY TNHH AN PHÚ THỊNH', 63.1578947368421)]
+  Final result: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Expected: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Status: PASS
+======================================================================
+Query: Công ty cổ phần May Việt mua gì?
+Output:
+  Extracted: ['May Việt']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT', 100.0), ('CÔNG TY TNHH MAY MẶC VIỆT', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 100.0), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 100.0)]
+  Final result: CÔNG TY CỔ PHẦN MAY VIỆT
+Expected: CÔNG TY CỔ PHẦN MAY VIỆT
+Status: PASS
+======================================================================
+Query: CTY TNHH Minh Long
+Output:
+  Extracted: ['Minh Long']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH MINH LONG PHÁT', 100.0), ('CÔNG TY CỔ PHẦN MINH LONG GROUP', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH LONG', 100.0), ('CÔNG TY TNHH MINH LUÂN', 77.77777777777777), ('CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 84.21052631578948)]
+  Final result: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Expected: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Status: PASS
+======================================================================
+Query: Hợp đồng công ty TNHH thương mại An Phát
+Output:
+  Extracted: ['An Phát']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH AN PHÁT PHÁT TRIỂN', 100.0), ('CÔNG TY CỔ PHẦN AN PHÁT HOLDINGS', 100.0), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 100.0), ('CÔNG TY TNHH MINH LONG PHÁT', 72.72727272727272), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD', 100.0), ('CÔNG TY TNHH AN PHƯỚC', 66.66666666666666), ('CÔNG TY TNHH AN PHÚ THỊNH', 63.1578947368421)]
+  Final result: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Expected: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Status: PASS
+======================================================================
+Query: Hợp đồng với cty An Phát
+Output:
+  Extracted: ['An Phát']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH AN PHÁT PHÁT TRIỂN', 100.0), ('CÔNG TY CỔ PHẦN AN PHÁT HOLDINGS', 100.0), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 100.0), ('CÔNG TY TNHH MINH LONG PHÁT', 72.72727272727272), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD', 100.0), ('CÔNG TY TNHH AN PHƯỚC', 66.66666666666666), ('CÔNG TY TNHH AN PHÚ THỊNH', 63.1578947368421)]
+  Final result: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Expected: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Status: PASS
+======================================================================
+Query: Tìm HD của May Việt
+Output:
+  Extracted: ['May Việt']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT', 100.0), ('CÔNG TY TNHH MAY MẶC VIỆT', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 100.0), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 100.0)]
+  Final result: CÔNG TY CỔ PHẦN MAY VIỆT
+Expected: CÔNG TY CỔ PHẦN MAY VIỆT
+Status: PASS
+======================================================================
+Query: HĐ công ty SX Minh Long
+Output:
+  Extracted: ['SX Minh Long']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH MINH LONG PHÁT', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH LONG', 100.0), ('CÔNG TY CỔ PHẦN MINH LONG GROUP', 100.0), ('CÔNG TY TNHH MINH LUÂN', 77.77777777777777), ('CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 84.21052631578948)]
+  Final result: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Expected: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Status: PASS
+======================================================================
+Query: Tôi muốn biết tổng giá trị tất cả các hợp đồng mà công ty An Phát đã ký kết trong năm 2023, bao gồm cả vai trò bên mua và bên bán
+Output:
+  Extracted: ['An Phát']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH AN PHÁT PHÁT TRIỂN', 100.0), ('CÔNG TY CỔ PHẦN AN PHÁT HOLDINGS', 100.0), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 100.0), ('CÔNG TY TNHH MINH LONG PHÁT', 72.72727272727272), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD', 100.0), ('CÔNG TY TNHH AN PHƯỚC', 66.66666666666666), ('CÔNG TY TNHH AN PHÚ THỊNH', 63.1578947368421)]
+  Final result: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Expected: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Status: PASS
+======================================================================
+Query: Cho tôi danh sách các sản phẩm mà bên May Việt đã đặt hàng, kèm theo số lượng và đơn giá của từng sản phẩm
+Output:
+  Extracted: ['May Việt']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT', 100.0), ('CÔNG TY TNHH MAY MẶC VIỆT', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 100.0), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 100.0)]
+  Final result: CÔNG TY CỔ PHẦN MAY VIỆT
+Expected: CÔNG TY CỔ PHẦN MAY VIỆT
+Status: PASS
+======================================================================
+Query: Ai là người đại diện ký hợp đồng cho phía Minh Long trong hợp đồng mua máy may công nghiệp?
+Output:
+  Extracted: ['Minh Long']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH MINH LONG PHÁT', 100.0), ('CÔNG TY CỔ PHẦN MINH LONG GROUP', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH LONG', 100.0), ('CÔNG TY TNHH MINH LUÂN', 77.77777777777777), ('CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 84.21052631578948)]
+  Final result: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Expected: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Status: PASS
+======================================================================
+Query: Hợp đồng Phát An
+Output:
+  Extracted: ['Phát An']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH AN PHÁT PHÁT TRIỂN', 100.0), ('CÔNG TY CỔ PHẦN AN PHÁT HOLDINGS', 100.0), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 100.0), ('CÔNG TY TNHH MINH LONG PHÁT', 72.72727272727272), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD', 100.0), ('CÔNG TY TNHH AN PHƯỚC', 66.66666666666666), ('CÔNG TY TNHH AN PHÚ THỊNH', 63.1578947368421)]
+  Final result: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Expected: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Status: PASS
+======================================================================
+Query: Việt May công ty
+Output:
+  Extracted: ['Việt May']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT', 100.0), ('CÔNG TY TNHH MAY MẶC VIỆT', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 100.0), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 100.0)]
+  Final result: CÔNG TY CỔ PHẦN MAY VIỆT
+Expected: CÔNG TY CỔ PHẦN MAY VIỆT
+Status: PASS
+======================================================================
+Query: Long Minh sản xuất
+Output:
+  Extracted: ['Long Minh']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH MINH LONG PHÁT', 100.0), ('CÔNG TY TNHH MINH LUÂN', 77.77777777777777), ('CÔNG TY TNHH SẢN XUẤT MINH LONG', 100.0), ('CÔNG TY CỔ PHẦN MINH LONG GROUP', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 84.21052631578948)]
+  Final result: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Expected: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Status: PASS
+======================================================================
+Query: Hợp đồng với D & D
+Output:
+  Extracted: ['D & D']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH D&D', 66.66666666666666), ('CÔNG TY TNHH D&D FOOD', 54.54545454545455)]
+  Final result: CÔNG TY TNHH D&D
+Expected: CÔNG TY TNHH D&D
+Status: PASS
+======================================================================
+Query: Công ty V . A . N có hợp đồng nào?
+Output:
+  Extracted: ['V . A . N']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH VẠN AN', 61.53846153846154)]
+  Final result: CÔNG TY TNHH VẠN AN
+Expected: CÔNG TY TNHH V.A.N
+Status: FAIL
+======================================================================
+Query: Tìm hợp đồng V.A.N.
+Output:
+  Extracted: ['V.A.N.']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH V.A.N', 90.9090909090909)]
+  Final result: CÔNG TY TNHH V.A.N
+Expected: CÔNG TY TNHH V.A.N
+Status: PASS
+======================================================================
+Query: Hợp đồng DD (D&D)
+Output:
+  Extracted: ['DD', 'D&D']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH D&D', 80.0)]
+  Final result: CÔNG TY TNHH D&D
+Expected: CÔNG TY TNHH D&D
+Status: PASS
+======================================================================
+Query: Hợp đồng nào có Samsung tham gia?
+Output:
+  Extracted: ['Samsung']
+  Retrieved: 10 candidates
+  Fuzzy matched: []
+  Final result: None
+Expected: NONE
+Status: PASS
+======================================================================
+Query: Tìm hợp đồng với công ty Hòa Phát
+Output:
+  Extracted: ['Hòa Phát']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN AN PHÁT HOLDINGS', 66.66666666666666), ('CÔNG TY TNHH AN PHÁT PHÁT TRIỂN', 66.66666666666666), ('CÔNG TY TNHH MINH LONG PHÁT', 66.66666666666666), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 80.0), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD', 66.66666666666666)]
+  Final result: NONE
+Expected: NONE
+Status: PASS
+======================================================================
+Query: Giá trị hợp đồng Vinamilk năm 2023
+Output:
+  Extracted: ['Vinamilk']
+  Retrieved: 10 candidates
+  Fuzzy matched: []
+  Final result: None
+Expected: NONE
+Status: PASS
+======================================================================
+Query: Công ty FPT có bao nhiêu hợp đồng?
+Output:
+  Extracted: ['FPT']
+  Retrieved: 10 candidates
+  Fuzzy matched: []
+  Final result: None
+Expected: NONE
+Status: PASS
+======================================================================
+Query: Hợp đồng với bên ABC XYZ
+Output:
+  Extracted: ['ABC XYZ']
+  Retrieved: 10 candidates
+  Fuzzy matched: []
+  Final result: None
+Expected: NONE
+Status: PASS
+======================================================================
+Query: Hợp đồng với An Phát (không phải An Phát Food)
+Output:
+  Extracted: ['An Phát']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH AN PHÁT PHÁT TRIỂN', 100.0), ('CÔNG TY CỔ PHẦN AN PHÁT HOLDINGS', 100.0), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 100.0), ('CÔNG TY TNHH MINH LONG PHÁT', 72.72727272727272), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD', 100.0), ('CÔNG TY TNHH AN PHƯỚC', 66.66666666666666), ('CÔNG TY TNHH AN PHÚ THỊNH', 63.1578947368421)]
+  Final result: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Expected: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Status: PASS
+======================================================================
+Query: Tìm hợp đồng May Việt gốc, không phải May Việt Tiến
+Output:
+  Extracted: ['May Việt gốc', 'May Việt Tiến']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT', 100.0), ('CÔNG TY TNHH MAY MẶC VIỆT', 83.33333333333333), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 80.0), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 80.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 80.0), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 80.0)]
+  Final result: CÔNG TY CỔ PHẦN MAY VIỆT
+Expected: CÔNG TY CỔ PHẦN MAY VIỆT
+Status: PASS
+======================================================================
+Query: Công ty Minh Long (công ty sản xuất, không phải Minh Long Ceramic)
+Output:
+  Extracted: ['Minh Long']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH MINH LONG PHÁT', 100.0), ('CÔNG TY CỔ PHẦN MINH LONG GROUP', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH LONG', 100.0), ('CÔNG TY TNHH MINH LUÂN', 77.77777777777777), ('CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 84.21052631578948)]
+  Final result: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Expected: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Status: PASS
+======================================================================
+Query: Ờ cho tôi hỏi là cái hợp đồng với bên An Phát ấy
+Output:
+  Extracted: ['An Phát']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH AN PHÁT PHÁT TRIỂN', 100.0), ('CÔNG TY CỔ PHẦN AN PHÁT HOLDINGS', 100.0), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT', 100.0), ('CÔNG TY TNHH MINH LONG PHÁT', 72.72727272727272), ('CÔNG TY TNHH THƯƠNG MẠI AN PHÁT FOOD', 100.0), ('CÔNG TY TNHH AN PHƯỚC', 66.66666666666666), ('CÔNG TY TNHH AN PHÚ THỊNH', 63.1578947368421)]
+  Final result: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Expected: CÔNG TY TNHH THƯƠNG MẠI AN PHÁT
+Status: PASS
+======================================================================
+Query: Này, tìm giúp tôi mấy cái hợp đồng của May Việt đi
+Output:
+  Extracted: ['May Việt']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY CỔ PHẦN MAY VIỆT', 100.0), ('CÔNG TY TNHH MAY MẶC VIỆT', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT THẮNG', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT TIẾN', 100.0), ('CÔNG TY CỔ PHẦN MAY VIỆT HƯNG', 100.0), ('CÔNG TY CỔ PHẦN DỆT MAY VIỆT NAM', 100.0)]
+  Final result: CÔNG TY CỔ PHẦN MAY VIỆT
+Expected: CÔNG TY CỔ PHẦN MAY VIỆT
+Status: PASS
+======================================================================
+Query: Hmm công ty Minh Long có hợp đồng gì không nhỉ?
+Output:
+  Extracted: ['Minh Long']
+  Retrieved: 10 candidates
+  Fuzzy matched: [('CÔNG TY TNHH MINH LONG PHÁT', 100.0), ('CÔNG TY CỔ PHẦN MINH LONG GROUP', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH LONG', 100.0), ('CÔNG TY TNHH MINH LUÂN', 77.77777777777777), ('CÔNG TY TNHH SẢN XUẤT MINH LONG CERAMIC', 100.0), ('CÔNG TY TNHH SẢN XUẤT MINH PHONG', 84.21052631578948)]
+  Final result: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Expected: CÔNG TY TNHH SẢN XUẤT MINH LONG
+Status: PASS
+======================================================================
+Query: Tổng giá trị tất cả hợp đồng năm 2023
+Output:
+  Extracted: None
+  Retrieved: 0 candidates
+  Fuzzy matched: []
+  Final result: None
+Expected: NONE
+Status: PASS
+======================================================================
+Query: Liệt kê các hợp đồng có giá trị trên 100 triệu
+Output:
+  Extracted: None
+  Retrieved: 0 candidates
+  Fuzzy matched: []
+  Final result: None
+Expected: NONE
+Status: PASS
+======================================================================
+Query: Ai là đại diện ký hợp đồng nhiều nhất?
+Output:
+  Extracted: None
+  Retrieved: 0 candidates
+  Fuzzy matched: []
+  Final result: None
+Expected: NONE
+Status: PASS
+======================================================================
+
+======================================================================
+SUMMARY
+======================================================================
+Correct: 55/61
+Accuracy: 90.16%
